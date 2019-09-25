@@ -9,7 +9,7 @@ league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None
 ```
 
 ### Links
-[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
+[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object), [Pick Object](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Object)
 ### Variables 
 ```python3
 league_id: int
