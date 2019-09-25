@@ -3,4 +3,4 @@ I am going to use this wiki as the main source for package documentation and a b
 
 ## Package Objects
 * [League](https://github.com/cwendt94/ff-espn-api/wiki/League-Object)
-* [Team](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
+  * [Team](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
