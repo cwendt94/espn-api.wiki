@@ -7,6 +7,9 @@ The League Object is used for getting all of your ESPN Fantasy data including se
 from ff_espn_api import League
 league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None)
 ```
+
+### Links
+[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
 ### Variables 
 ```python3
 league_id: int
@@ -14,8 +17,8 @@ year: int
 settings: Settings
 teams: List[Team]
 draft: List[Pick]
-current_week: int // current fantasy football week
-nfl_week: int // current nfl week
+current_week: int # current fantasy football week
+nfl_week: int # current nfl week
 ```
 
 ### Functions
