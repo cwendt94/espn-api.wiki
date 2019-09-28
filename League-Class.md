@@ -1,4 +1,4 @@
-# Documentation of all Variables and usable functions for League object
+# Documentation of all Variables and usable functions for League Class
 
 ## League
 The League Object is used for getting all of your ESPN Fantasy data including settings, teams, roster, players, free agents, box scores/match ups, and power rankings.
@@ -9,7 +9,7 @@ league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None
 ```
 
 ### Links
-[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object), [Pick Object](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Object), [Settings Object](https://github.com/cwendt94/ff-espn-api/wiki/Settings-Object)
+[Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object), [Pick Class](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Object), [Settings Class](https://github.com/cwendt94/ff-espn-api/wiki/Settings-Object)
 ### Variables 
 ```python3
 league_id: int
@@ -30,7 +30,7 @@ Returns more specific information on week match ups and can only be used with cu
 ```python3
 def box_scores(week: int = None) -> List[BoxScore]
 ```
-Calculates week power rankings using two step dominance. Returns a list of tuples with first position being score and second the Team object
+Calculates week power rankings using two step dominance. Returns a list of tuples with first position being score and second the Team Class
 ```python3
 def power_rankings(week: int=None) -> List[Tuples(str, Team)]
 ```
