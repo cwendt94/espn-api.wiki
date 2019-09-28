@@ -1,6 +1,7 @@
 # Documentation of all variables for Team Object
 
 ## Variables
+Check out [Player Object](https://github.com/cwendt94/ff-espn-api/wiki/Player-Object)!
 ```python3
 team_id: int
 team_abbrev: str
