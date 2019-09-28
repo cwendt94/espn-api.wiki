@@ -1,4 +1,4 @@
-# Documentation of all variables for Settings Object
+# Documentation of all variables for Settings Class
 This object holds all the information about the league's settings
 
 ## Variables
