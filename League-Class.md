@@ -22,20 +22,23 @@ nfl_week: int # current nfl week
 ```
 
 ### Functions
-Returns basic information on a match up for a current week. This can be used for previous years
+Returns basic information on a match up for a current week. This can be used for previous years  
+Check out [Matchup Class](https://github.com/cwendt94/ff-espn-api/wiki/Matchup-Class)!
 ```python3
 def scoreboard(week: int = None) -> List[Matchup]
 ```
-Returns more specific information on week match ups and can only be used with current season
+Returns more specific information on week match ups and can only be used with current season  
+Check out [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class)!
 ```python3
 def box_scores(week: int = None) -> List[BoxScore]
 ```
-Calculates week power rankings using two step dominance. Returns a list of tuples with first position being score and second the Team Class
+Calculates week power rankings using two step dominance. Returns a list of tuples with first position being score and second the [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class)
 ```python3
 def power_rankings(week: int=None) -> List[Tuples(str, Team)]
 ```
 Returns a list of free agents  
-position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX'
+position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX'  
+Check out [Box Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Player-Class)!
 ```python3
 def free_agents(week: int = None, size: int = 50, position: str = None) -> List[BoxPlayer]:
 ```
