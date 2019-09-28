@@ -14,5 +14,5 @@ espn_s2 = 'ASCWDWheghjwwqfwjqhgjkjgegkje'# example espn_s2
 league = League(league_id, year, espn_s2, swid)
 ``` 
 
-Check out [League Class](https://github.com/cwendt94/ff-espn-api/wiki/League-Object) page to find out all the information you can get on your League!  
+Check out [League Class](https://github.com/cwendt94/ff-espn-api/wiki/League-Class) page to find out all the information you can get on your League!  
 You should only need to access the League Object to get all of the data you need.
