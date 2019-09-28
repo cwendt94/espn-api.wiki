@@ -1,4 +1,4 @@
-# Documentation of all variables for Player Object
+# Documentation of all variables for Player Class
 
 ## Variables
 ```python3
