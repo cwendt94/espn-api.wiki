@@ -34,7 +34,8 @@ Calculates week power rankings using two step dominance. Returns a list of tuple
 ```python3
 def power_rankings(week: int=None) -> List[Tuples(str, Team)]
 ```
-Returns a list of free agents
+Returns a list of free agents  
+position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX'
 ```python3
 def free_agents(week: int = None, size: int = 50, position: str = None) -> List[BoxPlayer]:
 ```
