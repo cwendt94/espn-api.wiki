@@ -7,3 +7,4 @@
   * [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class)
   * [Pick Class](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Class)
   * [Settings Class](https://github.com/cwendt94/ff-espn-api/wiki/Settings-Class)
+  * [Matchup Class](https://github.com/cwendt94/ff-espn-api/wiki/Matchup -Class)
