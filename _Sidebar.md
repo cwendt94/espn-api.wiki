@@ -1,7 +1,7 @@
 [Home](https://github.com/cwendt94/ff-espn-api/wiki)
 ## API
-* [League Class/Interface](https://github.com/cwendt94/ff-espn-api/wiki/League-Object)
-  * [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
-  * [Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Player-Object)
-  * [Pick Class](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Object)
-  * [Settings Class](https://github.com/cwendt94/ff-espn-api/wiki/Settings-Object)
+* [League Class/Interface](https://github.com/cwendt94/ff-espn-api/wiki/League-Class)
+  * [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class)
+  * [Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class)
+  * [Pick Class](https://github.com/cwendt94/ff-espn-api/wiki/Pick-Class)
+  * [Settings Class](https://github.com/cwendt94/ff-espn-api/wiki/Settings-Class)
