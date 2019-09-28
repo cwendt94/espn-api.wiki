@@ -1,7 +1,7 @@
-# Documentation of all variables for Pick Object
+# Documentation of all variables for Pick Class
 This class is used to hold information about a draft pick
 ## Links
-[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Object)
+[Team Object](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class)
 ## Variables
 ```python3
 team: Team
