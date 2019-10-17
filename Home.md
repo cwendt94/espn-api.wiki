@@ -13,6 +13,8 @@ league = League(league_id=1245, year=2018)
 league = League(league_id=1245, year=2018, espn_s2='ASCWDWheghjwwqfwjqhgjkjgegkje', swid='{03JFJHW-FWFWF-044G}')
 # private league with username and password
 league = League(league_id=1245, year=2018, username='userName', password='pass')
+# debug mode
+league = League(league_id=1245, year=2018, debug=True)
 
 ``` 
 
