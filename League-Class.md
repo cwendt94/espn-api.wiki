@@ -3,9 +3,10 @@
 ## League
 The League Object is used for getting all of your ESPN Fantasy data including settings, teams, roster, players, free agents, box scores/match ups, and power rankings.
 ### Usage
+Set debug parameter to True if you want to see all of the ESPN API requests and responses print to the console
 ```python3
 from ff_espn_api import League
-league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None, username: str = None, password: str = None)
+league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None, username: str = None, password: str = None, debug=False)
 ```
 
 ### Links
