@@ -37,16 +37,15 @@ Calculates week power rankings using two step dominance. Returns a list of tuple
 ```python3
 def power_rankings(week: int=None) -> List[Tuples(str, Team)]
 ```
-Returns a list of free agents  
-position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX'  
+Returns a list of free agents   
 Check out [Box Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Player-Class)!
 ```python3
+# position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX' 
 def free_agents(week: int = None, size: int = 50, position: str = None) -> List[BoxPlayer]:
 ```
-Returns a list of Activities
-msg_type inputs: 'FA', 'WAVIER', 'TRADED'
-Check out [Box Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Player-Class)!
+Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class)  
 ```python3
+# msg_type inputs: 'FA', 'WAVIER', 'TRADED'
 def recent_activity(self, size: int = 25, msg_type: str = None) -> List[Activity]:
 ```
 
