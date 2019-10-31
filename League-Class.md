@@ -46,7 +46,7 @@ def free_agents(week: int = None, size: int = 50, position: str = None) -> List[
 Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class)  
 ```python3
 # msg_type inputs: 'FA', 'WAVIER', 'TRADED'
-def recent_activity(self, size: int = 25, msg_type: str = None) -> List[Activity]:
+def recent_activity(size: int = 25, msg_type: str = None) -> List[Activity]:
 ```
 
 Helper functions
