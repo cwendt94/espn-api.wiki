@@ -161,7 +161,6 @@ This can be used to view league trades and wavier wire drops/adds
 ```python
 # inputs:
 # - size: int defaults to 25
-# - only_trades: boolean defaults to False
 >>> activity = league.recent_activity() # returns List[Activity]
 >>> len(activity)
 25
