@@ -12,7 +12,7 @@
   * [Activity Class](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class)
 ## [Basketball](https://github.com/cwendt94/ff-espn-api/wiki/Basketball-Intro)
 ### API
-* [League Class/Interface](https://github.com/cwendt94/ff-espn-api/wiki/League-Class)
-  * [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class)
-  * [Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class)
-  * [Matchup Class](https://github.com/cwendt94/ff-espn-api/wiki/Matchup-Class)
+* [League Class/Interface](https://github.com/cwendt94/ff-espn-api/wiki/League-Class-Basketball)
+  * [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class-Basketball)
+  * [Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class-Basketball)
+  * [Matchup Class](https://github.com/cwendt94/ff-espn-api/wiki/Matchup-Class-Basketball)
