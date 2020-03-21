@@ -1,5 +1,5 @@
 [Home](https://github.com/cwendt94/ff-espn-api/wiki)
-## Football
+## [Football](https://github.com/cwendt94/ff-espn-api/wiki/Football-Intro)
 ### API
 * [League Class/Interface](https://github.com/cwendt94/ff-espn-api/wiki/League-Class)
   * [Team Class](https://github.com/cwendt94/ff-espn-api/wiki/Team-Class)
