@@ -5,7 +5,7 @@ The League Object is used for getting all of your ESPN Fantasy data including se
 ### Usage
 Set debug parameter to True if you want to see all of the ESPN API requests and responses print to the console
 ```python3
-from ff_espn_api import League
+from espn_api.football import League
 league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None, username: str = None, password: str = None, debug=False)
 ```
 
