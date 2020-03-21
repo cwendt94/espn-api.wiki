@@ -1,0 +1,17 @@
+# Documentation of all variables for Team Class
+
+## Variables
+Check out [Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class)!
+```python3
+team_id: int
+team_abbrev: str
+team_name: str
+division_id: str
+wins: int
+losses: int
+owner: str
+standing: int # standing before playoffs
+final_standings: int # final standing at end of season
+logo_url: str
+roster: List[Player]
+schedule: List[Team]
