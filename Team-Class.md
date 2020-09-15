@@ -7,6 +7,7 @@ team_id: int
 team_abbrev: str
 team_name: str
 division_id: str
+division_name: str
 wins: int
 losses: int
 points_for: int # total points for through out the season
