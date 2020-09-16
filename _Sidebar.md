@@ -16,3 +16,4 @@
   * [Team Class](https://github.com/cwendt94/espn-api/wiki/Team-Class-Basketball)
   * [Player Class](https://github.com/cwendt94/espn-api/wiki/Player-Class-Basketball)
   * [Matchup Class](https://github.com/cwendt94/espn-api/wiki/Matchup-Class-Basketball)
+  * [Activity Class](https://github.com/cwendt94/espn-api/wiki/Activity-Class-Basketball)
