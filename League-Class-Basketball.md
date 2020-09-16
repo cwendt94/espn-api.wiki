@@ -24,5 +24,15 @@ Check out [Matchup Class](https://github.com/cwendt94/ff-espn-api/wiki/Matchup-C
 ```python3
 def scoreboard(week: int = None) -> List[Matchup]
 ```
+Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class)  
+```python3
+# msg_type inputs: 'FA', 'WAVIER', 'TRADED'
+def recent_activity(size: int = 25, msg_type: str = None) -> List[Activity]:
+```
+Helper functions
+```python3
+def standings() -> List[Team]:
+def get_team_data(team_id: int) -> Team:
+```
 
 
