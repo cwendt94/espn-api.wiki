@@ -48,9 +48,9 @@ Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Acti
 # msg_type inputs: 'FA', 'WAVIER', 'TRADED'
 def recent_activity(size: int = 25, msg_type: str = None) -> List[Activity]:
 ```
-Returns a [Player](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class) with season stats or None if name invalid  
+Returns a [Player](https://github.com/cwendt94/ff-espn-api/wiki/Player-Class) with season stats or None if name or playerId invalid  
 ```python3
-def player_info(name: str) -> Player:
+def player_info(name: str = None, playerId: int = None) -> Player:
 ```
 
 Helper functions
