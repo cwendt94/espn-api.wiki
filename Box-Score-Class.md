@@ -1,4 +1,4 @@
-# Documentation of all variables for Player Class
+# Documentation of all variables for Box Score Class
 Holds information for a weeks box score.  
 Also see [Box Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Player-Class)!
 
