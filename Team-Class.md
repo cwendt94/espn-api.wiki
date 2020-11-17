@@ -10,6 +10,7 @@ division_id: str
 division_name: str
 wins: int
 losses: int
+ties: int
 points_for: int # total points for through out the season
 points_against: int # total points against through out the season
 owner: str
