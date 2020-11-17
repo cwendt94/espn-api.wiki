@@ -43,7 +43,7 @@ Check out [Box Player Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Pl
 # position inputs: 'QB', 'RB', 'WR', 'TE', 'D/ST', 'K', 'FLEX' 
 def free_agents(week: int = None, size: int = 50, position: str = None, position_id: int=None) -> List[BoxPlayer]:
 ```
-Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class)  
+Returns a list of [Activities](https://github.com/cwendt94/ff-espn-api/wiki/Activity-Class). ***Requires Authentication***  
 ```python3
 # msg_type inputs: 'FA', 'WAIVER', 'TRADED'
 def recent_activity(size: int = 25, msg_type: str = None) -> List[Activity]:
