@@ -10,6 +10,7 @@ division_id: str
 division_name: str
 wins: int
 losses: int
+ties: int
 owner: str
 standing: int # standing before playoffs
 final_standings: int # final standing at end of season
