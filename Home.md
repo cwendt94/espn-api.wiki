@@ -4,7 +4,7 @@ I am going to use this wiki as the main source for package documentation and a b
 If you can't find something or have a question please feel free to open a issue!
 
 ## Getting Started
-You will need your **league id** and **year**. For private leagues you will also need two more parameters; your **swid** and **espn_s2** or **username** and **password**. I would suggest to still login with your credentials even if your league is public so that you will be able to use the recent activity feature.  
+You will need your **league id** and **year**. For private leagues you will also need two more parameters; your **swid** and **espn_s2** or **username** and **password**. To find your **swid** and **espn_s2** check out this [discussion](https://github.com/cwendt94/espn-api/discussions/150)! I would suggest to still login with your credentials even if your league is public so that you will be able to use the recent activity feature.  
 This API currently supports Football and Basketball.
 ```python3
 # Football Import
