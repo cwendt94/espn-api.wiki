@@ -10,4 +10,5 @@ proTeam: str
 position: str
 injuryStatus: str
 stats: dict
+lineupSlot: str # SG, C, PG, SF, IR
 ```
