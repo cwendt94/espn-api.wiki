@@ -9,6 +9,7 @@ acquisitionType: str
 proTeam: str
 position: str
 injuryStatus: str
+injured: boolean
 stats: dict
 lineupSlot: str # SG, C, PG, SF, IR
 ```
