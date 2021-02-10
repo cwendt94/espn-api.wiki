@@ -35,6 +35,13 @@ Check out [Player Class](https://github.com/cwendt94/espn-api/wiki/Player-Class-
 # position inputs: 'PG', 'SG', 'SF', 'PF', 'C', 'G', 'F'
 def free_agents(week: int = None, size: int = 50, position: str = None, position_id: int=None) -> List[Player]:
 ```
+Returns more specific information for a matchup or scoring period   
+If `matchup_period` is provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for that whole matchup across multiple NBA games that week   
+If `scoring_period` is provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for that scoring period (usually a single day)  
+If `none` of the parameters are provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for the current matchup and up to the current scoring period
+```python3
+def box_scores(matchup_period: int = None, scoring_period: int = None) -> List[BoxScore]
+```
 Helper functions
 ```python3
 def standings() -> List[Team]:
