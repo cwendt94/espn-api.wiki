@@ -23,6 +23,20 @@ Player(Tyrese Haliburton), Player(Mason Plumlee), Player(Ivica Zubac), Player(Ot
 ```python
 >>> team = league.teams[0]
 >>> player = team.roster[0]
+>>> player
+Player(Damian Lillard)
+>>> player.name
+'Damian Lillard'
+>>> player.playerId
+6606
+>>> player.position
+'PG'
+>>> player.proTeam
+'POR'
+>>> player.eligibleSlots
+['PG', 'G', 'G/F', 'UT', 'BE', 'IR']
+>>> player.acquisitionType
+'DRAFT'
 ```
 ### Get scoreboard of current/specific week
 ```python
