@@ -38,9 +38,11 @@ def free_agents(week: int = None, size: int = 50, position: str = None, position
 Returns more specific information for a matchup or scoring period   
 If `matchup_period` is provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for that whole matchup across multiple NBA games that week   
 If `scoring_period` is provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for that scoring period (usually a single day)  
-If `none` of the parameters are provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for the current matchup and up to the current scoring period
+If `none` of the parameters are provided: It will return the [Box Score Class](https://github.com/cwendt94/ff-espn-api/wiki/Box-Score-Class-Basketball) for the current matchup and up to the current scoring period   
+If `matchup_total` is set to `False` the points will show for that current scoring period else it will show total points for the matchup  
+*(Note: If league scoring is category you will have to pass both `scoring_period` and `matchup_period` to get box score )*
 ```python3
-def box_scores(matchup_period: int = None, scoring_period: int = None) -> List[BoxScore]
+def box_scores(matchup_period: int = None, scoring_period: int = None, matchup_total: bool = True) -> List[BoxScore]
 ```
 Helper functions
 ```python3
