@@ -19,3 +19,6 @@
   * [Activity Class](https://github.com/cwendt94/espn-api/wiki/Activity-Class-Basketball)
   * [Box Player Class](https://github.com/cwendt94/espn-api/wiki/Box-Player-Class-Basketball)
   * [Box Score Class](https://github.com/cwendt94/espn-api/wiki/Box-Score-Class-Basketball)
+## [Baseball](https://github.com/cwendt94/espn-api/wiki/Baseball-Intro)
+### API
+* [League Class/Interface](https://github.com/cwendt94/espn-api/wiki/League-Class-Baseball)
