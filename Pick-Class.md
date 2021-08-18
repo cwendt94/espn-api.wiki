@@ -11,4 +11,5 @@ round_num: int
 round_pick: int
 bid_amount: int
 keeper_status: bool
+nominatingTeam: Team # nominating team for auction drafts
 ```
