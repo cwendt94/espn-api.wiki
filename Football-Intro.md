@@ -158,7 +158,7 @@ This can be used to view league trades and wavier wire drops/adds
 ...
 (Team(Mack Sauce), 'DROPPED', 'Terrell Suggs')
 
->>> activitys = league.recent_activity(only_trades=True)
+>>> activitys = league.recent_activity(msg_type='TRADED')
 >>> for activity in activitys:
 ...     for action in activity.actions:
 ...             action
