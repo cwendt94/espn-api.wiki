@@ -13,6 +13,10 @@ losses: int
 ties: int
 points_for: int # total points for through out the season
 points_against: int # total points against through out the season
+acquisitions: int # number of acquisitions made by the team
+acquisition_budget_spent: int # budget spent on acquisitions 
+drops: int # number of drops made by the team
+trades: int # number of trades made by the team 
 owner: str
 streak_type: str # string of either WIN or LOSS
 streak_length: int # how long the streak is for streak type
