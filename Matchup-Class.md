@@ -7,4 +7,6 @@ home_team: Team
 home_score: int
 away_team: Team
 away_score: int
+is_playoff: bool
+matchup_type: str # values NONE (regular game) WINNERS_BRACKET LOSERS_CONSOLATION_LADDER WINNERS_CONSOLATION_LADDER
 ```  
