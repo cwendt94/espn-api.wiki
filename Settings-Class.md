@@ -12,4 +12,5 @@ trade_deadline: int epoch
 name: str
 tie_rule: int
 playoff_seed_tie_rule: int
+faab: bool # Is the league using a free agent acquisition budget
 ```
