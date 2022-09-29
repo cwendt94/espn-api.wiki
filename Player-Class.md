@@ -8,6 +8,7 @@ posRank: int # players positional rank
 eligibleSlots: List[str] # example ['WR', 'WR/TE/RB']
 acquisitionType: str
 proTeam: str # 'PIT' or 'LAR'
+onTeamId: int # id of fantasy team 
 position: str # main position like 'TE' or 'QB'
 injuryStatus: str
 injured: boolean
