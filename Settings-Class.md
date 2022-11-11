@@ -11,6 +11,9 @@ keeper_count: int
 trade_deadline: int epoch
 name: str
 tie_rule: int
+playoff_tie_rule: int
 playoff_seed_tie_rule: int
 faab: bool # Is the league using a free agent acquisition budget
+scoring_format: List[dict] # example [{'abbr': 'RETD', 'label': 'TD Reception', 'id': 43, 'points': 6.0}]
 ```
+See full list of scoring formats [here](https://github.com/cwendt94/espn-api/blob/master/espn_api/football/constant.py#L271)
