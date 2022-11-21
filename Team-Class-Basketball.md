@@ -13,7 +13,7 @@ losses: int
 ties: int
 owner: str
 standing: int # standing before playoffs
-final_standings: int # final standing at end of season
+final_standing: int # final standing at end of season
 logo_url: str
 roster: List[Player]
 schedule: List[Team]
