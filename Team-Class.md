@@ -21,7 +21,7 @@ owner: str
 streak_type: str # string of either WIN or LOSS
 streak_length: int # how long the streak is for streak type
 standing: int # standing before playoffs
-final_standings: int # final standing at end of season
+final_standing: int # final standing at end of season
 draft_projected_rank: int # projected rank after draft
 playoff_pct: int # teams projected chance to make playoffs
 logo_url: str
