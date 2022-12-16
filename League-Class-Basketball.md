@@ -16,6 +16,8 @@ league = League(league_id: int, year: int, espn_s2: str = None, swid: str = None
 league_id: int
 year: int
 teams: List[Team]
+settings: Settings
+draft: List[Pick]
 ```
 
 ### Functions
