@@ -15,6 +15,7 @@
 * [League Class/Interface](https://github.com/cwendt94/espn-api/wiki/League-Class-Basketball)
   * [Team Class](https://github.com/cwendt94/espn-api/wiki/Team-Class-Basketball)
   * [Player Class](https://github.com/cwendt94/espn-api/wiki/Player-Class-Basketball)
+  * [Pick Class](https://github.com/cwendt94/espn-api/wiki/Pick-Class-Basketball)
   * [Matchup Class](https://github.com/cwendt94/espn-api/wiki/Matchup-Class-Basketball)
   * [Activity Class](https://github.com/cwendt94/espn-api/wiki/Activity-Class-Basketball)
   * [Box Player Class](https://github.com/cwendt94/espn-api/wiki/Box-Player-Class-Basketball)
