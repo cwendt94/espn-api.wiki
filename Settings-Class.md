@@ -13,6 +13,7 @@ name: str
 tie_rule: int
 playoff_tie_rule: int
 playoff_seed_tie_rule: int
+playoff_matchup_period_length: int # Weeks Per Playoff Matchup
 faab: bool # Is the league using a free agent acquisition budget
 scoring_format: List[dict] # example [{'abbr': 'RETD', 'label': 'TD Reception', 'id': 43, 'points': 6.0}]
 ```
