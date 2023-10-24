@@ -16,4 +16,4 @@ standing: int # standing before playoffs
 final_standing: int # final standing at end of season
 logo_url: str
 roster: List[Player]
-schedule: List[Team]
+schedule: List[Matchup]
