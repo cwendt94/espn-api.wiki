@@ -11,7 +11,7 @@ division_name: str
 wins: int
 losses: int
 ties: int
-owner: str
+owners: List[str] # array of owner ids
 standing: int # standing before playoffs
 final_standing: int # final standing at end of season
 logo_url: str
