@@ -5,6 +5,7 @@
 name: str
 playerId: int
 eligibleSlots = List[str]
+posRank: int # players positional rank
 acquisitionType: str
 proTeam: str
 position: str
