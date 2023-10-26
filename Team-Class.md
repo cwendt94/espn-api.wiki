@@ -17,7 +17,7 @@ acquisitions: int # number of acquisitions made by the team
 acquisition_budget_spent: int # budget spent on acquisitions 
 drops: int # number of drops made by the team
 trades: int # number of trades made by the team 
-owner: str
+owners: List[str] # array of owner ids
 streak_type: str # string of either WIN or LOSS
 streak_length: int # how long the streak is for streak type
 standing: int # standing before playoffs
