@@ -20,6 +20,7 @@ teams: List[Team]
 draft: List[Pick]
 current_week: int # current fantasy football week
 nfl_week: int # current nfl week
+previousSeasons: List[str] # list of leagues previous seasons
 ```
 
 ### Functions
