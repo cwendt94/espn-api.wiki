@@ -12,4 +12,5 @@ pro_pos_rank: int # the rank the pro team is against that players position
 game_played: int # 0 (not played/playing) or 100 (finished game)
 game_date: datetime # datetime object of when the pro game starts
 on_bye_week: boolean # whether or not the player is on a bye
+active_status: str # whether the player was active or not 
 ``` 
