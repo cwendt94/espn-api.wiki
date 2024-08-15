@@ -6,6 +6,7 @@ name: str
 playerId: int
 posRank: int # players positional rank
 eligibleSlots: List[str] # example ['WR', 'WR/TE/RB']
+lineupSlot: str # the players lineup position
 acquisitionType: str
 proTeam: str # 'PIT' or 'LAR'
 onTeamId: int # id of fantasy team 
