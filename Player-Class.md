@@ -9,6 +9,7 @@ eligibleSlots: List[str] # example ['WR', 'WR/TE/RB']
 lineupSlot: str # the players lineup position
 acquisitionType: str
 proTeam: str # 'PIT' or 'LAR'
+schedule: dict # key is scoring period, example: {'1': {'team': 'LAR', 'date': datetime.datetime(2018, 10, 17, 23, 0)}}
 onTeamId: int # id of fantasy team 
 position: str # main position like 'TE' or 'QB'
 injuryStatus: str
