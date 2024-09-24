@@ -13,6 +13,7 @@ losses: int
 ties: int
 points_for: int # total points for through out the season
 points_against: int # total points against through out the season
+waiver_rank: int # waiver position
 acquisitions: int # number of acquisitions made by the team
 acquisition_budget_spent: int # budget spent on acquisitions 
 drops: int # number of drops made by the team
