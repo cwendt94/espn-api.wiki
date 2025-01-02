@@ -11,6 +11,8 @@ division_name: str
 wins: int
 losses: int
 ties: int
+points_for: int # total points for through out the season
+points_against: int # total points against through out the season
 owners: List[str] # array of owner ids
 standing: int # standing before playoffs
 final_standing: int # final standing at end of season
