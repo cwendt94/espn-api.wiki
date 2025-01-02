@@ -18,6 +18,7 @@ acquisitions: int # number of acquisitions made by the team
 acquisition_budget_spent: int # budget spent on acquisitions 
 drops: int # number of drops made by the team
 trades: int # number of trades made by the team 
+move_to_ir: int # number of players move to ir
 owners: List[dict] # array of owner dict example: { id: '1234', displayName: 'team', firstName: 'Bob', lastName: 'Joe'} 
 # Note for owners name attributes will only be available for private leagues. Public leagues will not show name data.
 stats: dict # holds teams season long stats
